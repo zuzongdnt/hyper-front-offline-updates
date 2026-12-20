@@ -1,3 +1,25 @@
+## Latest: V3.13 Hotfix 3 — Unlimited Gold and Gems
+
+Gold and Gems no longer decrease when spent in the offline build. Existing account/hero levels, EXP, Ranked progress and equipment are retained. Full cosmetics and EXP x3 remain enabled. The existing V3.13 APK and OBB still work.
+
+**First-time updater setup:** paste this address into the **Update address** field (it is blank in the base APK):
+
+```
+https://raw.githubusercontent.com/zuzongdnt/hyper-front-offline-updates/main/stable.json
+```
+
+Fully close and reopen the app, open **UPDATES**, press **CHECK FOR UPDATES**, then **DOWNLOAD CHANGED GAME FILES**. Wait for completion before pressing **PLAY OFFLINE**. The APK installation button being grey is expected for a data-only patch. Do not uninstall or clear app data. The address is saved after a successful check.
+
+New players install V3.13 and its base data first, then follow those update steps. [Hotfix 3 notes, tests and remaining issues](https://github.com/zuzongdnt/hyper-front-offline-updates/releases/tag/v3.13-hotfix3).
+
+Some Civic paths and phone-specific Ranked, dark-map and FPS reports still need confirmation. This currency-only patch retains the prior gameplay fixes.
+
+Thanks to everyone who reported bugs and shared screenshots and videos.
+
+Zuzong
+
+---
+
 # Hyper Front Offline — updates by Zuzong
 
 Public Android release files and signed update metadata. Game progress stays on your device.
